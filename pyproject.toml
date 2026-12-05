@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools==65.5.0", "wheel==0.46.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-bond-engine"
+version = "1.0.0"
+description = "Deterministic, high-throughput bond pricing, OAS, risk, and price-elasticity clearing engine."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==2.4.2",
+    "scipy==1.17.1",
+    "pandas==3.0.1",
+    "pydantic==2.13.4",
+    "orjson==3.12.0",
+    "typer==0.24.1",
+    "rich==14.3.3",
+    "fastapi==0.136.1",
+    "uvicorn==0.47.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.1.1",
+    "pytest-cov==7.1.0",
+    "httpx==0.28.1",
+    "ruff==0.15.20",
+]
+
+[project.scripts]
+bond-engine = "bond_engine.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

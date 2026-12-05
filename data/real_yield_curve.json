@@ -1,0 +1,632 @@
+{
+  "source": "U.S. Department of the Treasury",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+  "as_of_date": "12/03/2026",
+  "history_rows": 231,
+  "par_curve": [
+    {
+      "tenor_years": 0.083333,
+      "par_yield": 0.0429
+    },
+    {
+      "tenor_years": 0.166667,
+      "par_yield": 0.0435
+    },
+    {
+      "tenor_years": 0.25,
+      "par_yield": 0.0434
+    },
+    {
+      "tenor_years": 0.333333,
+      "par_yield": 0.044500000000000005
+    },
+    {
+      "tenor_years": 0.5,
+      "par_yield": 0.0452
+    },
+    {
+      "tenor_years": 1.0,
+      "par_yield": 0.0471
+    },
+    {
+      "tenor_years": 2.0,
+      "par_yield": 0.048600000000000004
+    },
+    {
+      "tenor_years": 3.0,
+      "par_yield": 0.0489
+    },
+    {
+      "tenor_years": 5.0,
+      "par_yield": 0.0492
+    },
+    {
+      "tenor_years": 7.0,
+      "par_yield": 0.0499
+    },
+    {
+      "tenor_years": 10.0,
+      "par_yield": 0.0508
+    },
+    {
+      "tenor_years": 20.0,
+      "par_yield": 0.0547
+    },
+    {
+      "tenor_years": 30.0,
+      "par_yield": 0.0542
+    }
+  ],
+  "recent_snapshots": [
+    {
+      "date": "12/03/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.0429
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.0435
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0434
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.044500000000000005
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.0452
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.0471
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.048600000000000004
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.0489
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.0492
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.0499
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.0508
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.0547
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.0542
+        }
+      ]
+    },
+    {
+      "date": "12/02/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.0429
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.043
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0433
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.044500000000000005
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.0452
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.0472
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.048600000000000004
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.048799999999999996
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.049100000000000005
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.049800000000000004
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.0507
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.0546
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.0542
+        }
+      ]
+    },
+    {
+      "date": "12/01/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.043
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.043
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0432
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.0441
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.0452
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.046900000000000004
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.0484
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.048499999999999995
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.0489
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.0496
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.0506
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.0546
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.0541
+        }
+      ]
+    },
+    {
+      "date": "11/30/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.042800000000000005
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.0431
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0432
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.044000000000000004
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.045
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.0464
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.047400000000000005
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.047400000000000005
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.047599999999999996
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.0483
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.0493
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.0535
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.053099999999999994
+        }
+      ]
+    },
+    {
+      "date": "11/27/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.042699999999999995
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.043
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0435
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.0438
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.0446
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.0461
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.046900000000000004
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.0472
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.047400000000000005
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.0482
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.049400000000000006
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.0536
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.0533
+        }
+      ]
+    },
+    {
+      "date": "11/25/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.042699999999999995
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.043
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0434
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.0437
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.0444
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.045599999999999995
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.0461
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.0464
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.04650000000000001
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.047400000000000005
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.048499999999999995
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.0528
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.0524
+        }
+      ]
+    },
+    {
+      "date": "11/24/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.0421
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.042800000000000005
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0436
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.0436
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.0446
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.045899999999999996
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.0463
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.0467
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.046900000000000004
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.0479
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.049100000000000005
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.0533
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.053
+        }
+      ]
+    },
+    {
+      "date": "11/23/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.042
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.043
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0437
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.0436
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.044500000000000005
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.045700000000000005
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.0463
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.046900000000000004
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.047400000000000005
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.0481
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.0492
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.0533
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.0529
+        }
+      ]
+    },
+    {
+      "date": "11/20/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.04190000000000001
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.042800000000000005
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0432
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.0432
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.0438
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.0451
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.0463
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.04650000000000001
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.0471
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.048
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.0492
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.053399999999999996
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.053099999999999994
+        }
+      ]
+    },
+    {
+      "date": "11/19/2026",
+      "points": [
+        {
+          "tenor_years": 0.083333,
+          "par_yield": 0.042
+        },
+        {
+          "tenor_years": 0.166667,
+          "par_yield": 0.0429
+        },
+        {
+          "tenor_years": 0.25,
+          "par_yield": 0.0434
+        },
+        {
+          "tenor_years": 0.333333,
+          "par_yield": 0.0435
+        },
+        {
+          "tenor_years": 0.5,
+          "par_yield": 0.044199999999999996
+        },
+        {
+          "tenor_years": 1.0,
+          "par_yield": 0.0462
+        },
+        {
+          "tenor_years": 2.0,
+          "par_yield": 0.047599999999999996
+        },
+        {
+          "tenor_years": 3.0,
+          "par_yield": 0.0481
+        },
+        {
+          "tenor_years": 5.0,
+          "par_yield": 0.048600000000000004
+        },
+        {
+          "tenor_years": 7.0,
+          "par_yield": 0.049400000000000006
+        },
+        {
+          "tenor_years": 10.0,
+          "par_yield": 0.0504
+        },
+        {
+          "tenor_years": 20.0,
+          "par_yield": 0.054299999999999994
+        },
+        {
+          "tenor_years": 30.0,
+          "par_yield": 0.054000000000000006
+        }
+      ]
+    }
+  ]
+}

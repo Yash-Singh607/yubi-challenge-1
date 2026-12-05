@@ -1,0 +1,3976 @@
+[
+  {
+    "bond_id": "UST-10Y-BENCHMARK",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-06-06",
+    "maturity_date": "2036-12-15",
+    "coupon_rate": 0.0508,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "rating": "SOVEREIGN",
+    "sector": "TREASURY"
+  },
+  {
+    "bond_id": "YUBI-IND-CORP-CALLABLE-5Y",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-08-05",
+    "maturity_date": "2031-06-30",
+    "coupon_rate": 0.0725,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "rating": "AA",
+    "sector": "NBFC",
+    "call_schedule": [
+      {
+        "exercise_date": "2028-06-30",
+        "strike_price": 101.5
+      },
+      {
+        "exercise_date": "2029-06-30",
+        "strike_price": 100.5
+      },
+      {
+        "exercise_date": "2030-06-30",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "YUBI-AMORT-ABS-4Y",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-10-04",
+    "maturity_date": "2030-03-31",
+    "coupon_rate": 0.068,
+    "frequency": 4,
+    "day_count": "ACT/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "equal_amortization": true,
+    "rating": "AA+",
+    "sector": "SECURITIZED"
+  },
+  {
+    "bond_id": "EU-FRN-SOFR-3Y",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-10-19",
+    "maturity_date": "2029-09-30",
+    "coupon_rate": 0.05,
+    "frequency": 4,
+    "day_count": "ACT/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "floating_spread_bps": 135.0,
+    "floating_floor": 0.035,
+    "floating_cap": 0.085,
+    "index_fixing_rate": 0.0452,
+    "rating": "A",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "STEP-UP-INFRA-6Y",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-09-04",
+    "maturity_date": "2032-12-15",
+    "coupon_rate": 0.055,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "step_schedule": [
+      {
+        "effective_date": "2026-09-04",
+        "coupon_rate": 0.055
+      },
+      {
+        "effective_date": "2028-12-15",
+        "coupon_rate": 0.065
+      },
+      {
+        "effective_date": "2030-12-15",
+        "coupon_rate": 0.075
+      }
+    ],
+    "rating": "BBB",
+    "sector": "INFRASTRUCTURE"
+  },
+  {
+    "bond_id": "STRIPS-ZERO-10Y",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-11-23",
+    "maturity_date": "2036-11-15",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "rating": "AAA",
+    "sector": "SOVEREIGN_STRIP"
+  },
+  {
+    "bond_id": "PUTABLE-CORP-5Y",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-11-03",
+    "maturity_date": "2031-11-15",
+    "coupon_rate": 0.058,
+    "frequency": 2,
+    "day_count": "30E/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "rating": "A",
+    "sector": "INDUSTRIAL",
+    "put_schedule": [
+      {
+        "exercise_date": "2028-11-15",
+        "strike_price": 99.5
+      },
+      {
+        "exercise_date": "2029-11-15",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0007-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-11-06",
+    "maturity_date": "2028-12-30",
+    "coupon_rate": 0.0484,
+    "frequency": 1,
+    "day_count": "30E/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0008-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-07-22",
+    "maturity_date": "2031-09-15",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "A",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0009-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2025-10-26",
+    "maturity_date": "2027-03-31",
+    "coupon_rate": 0.0517,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "SOVEREIGN",
+    "sector": "BANKING",
+    "floating_spread_bps": 226.4,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0010-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-10-01",
+    "maturity_date": "2033-01-31",
+    "coupon_rate": 0.0425,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AAA",
+    "sector": "CORPORATE",
+    "step_schedule": [
+      {
+        "effective_date": "2025-10-01",
+        "coupon_rate": 0.0425
+      },
+      {
+        "effective_date": "2029-01-28",
+        "coupon_rate": 0.055
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0011-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2025-12-15",
+    "maturity_date": "2027-04-30",
+    "coupon_rate": 0.0863,
+    "frequency": 1,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BBB",
+    "sector": "BANKING",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0012-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-05-13",
+    "maturity_date": "2029-06-28",
+    "coupon_rate": 0.051,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "INFRA",
+    "call_schedule": [
+      {
+        "exercise_date": "2027-06-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2028-06-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0013-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-08-02",
+    "maturity_date": "2033-11-28",
+    "coupon_rate": 0.0545,
+    "frequency": 4,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "BANKING",
+    "put_schedule": [
+      {
+        "exercise_date": "2029-11-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0014-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-08-02",
+    "maturity_date": "2028-10-30",
+    "coupon_rate": 0.0743,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0015-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-11-01",
+    "maturity_date": "2033-10-31",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "A",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0016-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2025-10-28",
+    "maturity_date": "2028-01-15",
+    "coupon_rate": 0.0726,
+    "frequency": 1,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "A",
+    "sector": "INFRA",
+    "floating_spread_bps": 156.4,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0017-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-12-05",
+    "maturity_date": "2027-12-15",
+    "coupon_rate": 0.0881,
+    "frequency": 4,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "NBFC",
+    "step_schedule": [
+      {
+        "effective_date": "2025-12-05",
+        "coupon_rate": 0.0881
+      },
+      {
+        "effective_date": "2027-12-15",
+        "coupon_rate": 0.1006
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0018-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-11-17",
+    "maturity_date": "2046-12-30",
+    "coupon_rate": 0.0807,
+    "frequency": 4,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "NBFC",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0019-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-01-16",
+    "maturity_date": "2027-06-30",
+    "coupon_rate": 0.0417,
+    "frequency": 1,
+    "day_count": "ACT/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "A",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0020-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-11-09",
+    "maturity_date": "2028-08-15",
+    "coupon_rate": 0.081,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "BB",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0021-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-08-02",
+    "maturity_date": "2041-09-28",
+    "coupon_rate": 0.0537,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0022-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-05-29",
+    "maturity_date": "2028-01-28",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0023-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2025-09-04",
+    "maturity_date": "2027-06-15",
+    "coupon_rate": 0.0493,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "A",
+    "sector": "INFRA",
+    "floating_spread_bps": 93.5,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0024-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-10-01",
+    "maturity_date": "2046-07-28",
+    "coupon_rate": 0.0408,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BB",
+    "sector": "CORPORATE",
+    "step_schedule": [
+      {
+        "effective_date": "2025-10-01",
+        "coupon_rate": 0.0408
+      },
+      {
+        "effective_date": "2036-07-28",
+        "coupon_rate": 0.0533
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0025-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-10-18",
+    "maturity_date": "2028-07-30",
+    "coupon_rate": 0.0499,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "INFRA",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0026-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-08-28",
+    "maturity_date": "2031-02-28",
+    "coupon_rate": 0.0409,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "INFRA",
+    "call_schedule": [
+      {
+        "exercise_date": "2028-02-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2029-02-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0027-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-08-01",
+    "maturity_date": "2046-07-15",
+    "coupon_rate": 0.0577,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BBB",
+    "sector": "SOVEREIGN",
+    "put_schedule": [
+      {
+        "exercise_date": "2036-07-15",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0028-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-08-31",
+    "maturity_date": "2046-04-30",
+    "coupon_rate": 0.0931,
+    "frequency": 1,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "A",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0029-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-10-20",
+    "maturity_date": "2029-09-15",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0030-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-01-26",
+    "maturity_date": "2031-10-15",
+    "coupon_rate": 0.0399,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "BANKING",
+    "floating_spread_bps": 127.1,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0031-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-03-29",
+    "maturity_date": "2033-06-15",
+    "coupon_rate": 0.0625,
+    "frequency": 1,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "AA+",
+    "sector": "NBFC",
+    "step_schedule": [
+      {
+        "effective_date": "2026-03-29",
+        "coupon_rate": 0.0625
+      },
+      {
+        "effective_date": "2029-06-15",
+        "coupon_rate": 0.075
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0032-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2025-08-24",
+    "maturity_date": "2036-02-28",
+    "coupon_rate": 0.0521,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "BANKING",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0033-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-08-20",
+    "maturity_date": "2028-02-28",
+    "coupon_rate": 0.0519,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AA",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0034-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-10-02",
+    "maturity_date": "2027-11-30",
+    "coupon_rate": 0.0376,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "A",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0035-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-09-22",
+    "maturity_date": "2027-02-28",
+    "coupon_rate": 0.0372,
+    "frequency": 4,
+    "day_count": "ACT/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0036-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-08-15",
+    "maturity_date": "2027-06-28",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30E/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "BB",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0037-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2025-08-02",
+    "maturity_date": "2029-04-28",
+    "coupon_rate": 0.0879,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "NBFC",
+    "floating_spread_bps": 213.2,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0038-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-05-07",
+    "maturity_date": "2028-01-31",
+    "coupon_rate": 0.047,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "NBFC",
+    "step_schedule": [
+      {
+        "effective_date": "2026-05-07",
+        "coupon_rate": 0.047
+      },
+      {
+        "effective_date": "2027-01-28",
+        "coupon_rate": 0.0595
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0039-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-06-03",
+    "maturity_date": "2041-05-15",
+    "coupon_rate": 0.0561,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "NBFC",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0040-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-10-30",
+    "maturity_date": "2033-02-28",
+    "coupon_rate": 0.0787,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AAA",
+    "sector": "BANKING",
+    "call_schedule": [
+      {
+        "exercise_date": "2029-02-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2030-02-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0041-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-11-21",
+    "maturity_date": "2027-07-15",
+    "coupon_rate": 0.0905,
+    "frequency": 4,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0042-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-12-14",
+    "maturity_date": "2036-02-29",
+    "coupon_rate": 0.0536,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AAA",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0043-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-12-13",
+    "maturity_date": "2041-07-28",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0044-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2025-10-12",
+    "maturity_date": "2041-10-30",
+    "coupon_rate": 0.0615,
+    "frequency": 2,
+    "day_count": "30E/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "SOVEREIGN",
+    "floating_spread_bps": 186.0,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0045-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-10-02",
+    "maturity_date": "2036-04-30",
+    "coupon_rate": 0.0834,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "A",
+    "sector": "CORPORATE",
+    "step_schedule": [
+      {
+        "effective_date": "2026-10-02",
+        "coupon_rate": 0.0834
+      },
+      {
+        "effective_date": "2031-04-28",
+        "coupon_rate": 0.0959
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0046-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-04-20",
+    "maturity_date": "2046-11-28",
+    "coupon_rate": 0.0768,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "CORPORATE",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0047-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-07-29",
+    "maturity_date": "2041-03-31",
+    "coupon_rate": 0.0684,
+    "frequency": 1,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "BBB",
+    "sector": "SOVEREIGN",
+    "call_schedule": [
+      {
+        "exercise_date": "2033-03-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2034-03-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0048-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-10-28",
+    "maturity_date": "2036-08-31",
+    "coupon_rate": 0.0618,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "BANKING",
+    "put_schedule": [
+      {
+        "exercise_date": "2031-08-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0049-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-01-02",
+    "maturity_date": "2046-04-30",
+    "coupon_rate": 0.0396,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "A",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0050-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-09-02",
+    "maturity_date": "2029-04-30",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30E/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "AA",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0051-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-04-20",
+    "maturity_date": "2046-01-28",
+    "coupon_rate": 0.0584,
+    "frequency": 2,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "BANKING",
+    "floating_spread_bps": 205.8,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0052-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-02-16",
+    "maturity_date": "2041-12-28",
+    "coupon_rate": 0.0482,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "INFRA",
+    "step_schedule": [
+      {
+        "effective_date": "2026-02-16",
+        "coupon_rate": 0.0482
+      },
+      {
+        "effective_date": "2033-12-28",
+        "coupon_rate": 0.0607
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0053-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2025-09-14",
+    "maturity_date": "2029-08-28",
+    "coupon_rate": 0.067,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "INFRA",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0054-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-10-24",
+    "maturity_date": "2029-05-31",
+    "coupon_rate": 0.0477,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "AA+",
+    "sector": "CORPORATE",
+    "call_schedule": [
+      {
+        "exercise_date": "2027-05-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2028-05-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0055-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-11-09",
+    "maturity_date": "2046-12-15",
+    "coupon_rate": 0.0485,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "CORPORATE",
+    "put_schedule": [
+      {
+        "exercise_date": "2036-12-15",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0056-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-07-19",
+    "maturity_date": "2029-03-31",
+    "coupon_rate": 0.0419,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "A",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0057-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-10-16",
+    "maturity_date": "2028-03-30",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BBB",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0058-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-01-19",
+    "maturity_date": "2028-12-28",
+    "coupon_rate": 0.0768,
+    "frequency": 1,
+    "day_count": "ACT/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AA",
+    "sector": "BANKING",
+    "floating_spread_bps": 55.2,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0059-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-11-12",
+    "maturity_date": "2036-07-31",
+    "coupon_rate": 0.061,
+    "frequency": 1,
+    "day_count": "ACT/360",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "SOVEREIGN",
+    "step_schedule": [
+      {
+        "effective_date": "2026-11-12",
+        "coupon_rate": 0.061
+      },
+      {
+        "effective_date": "2031-07-28",
+        "coupon_rate": 0.0735
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0060-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-01-07",
+    "maturity_date": "2033-09-30",
+    "coupon_rate": 0.0611,
+    "frequency": 2,
+    "day_count": "30E/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "INFRA",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0061-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-10-30",
+    "maturity_date": "2031-08-31",
+    "coupon_rate": 0.0367,
+    "frequency": 2,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "BANKING",
+    "call_schedule": [
+      {
+        "exercise_date": "2028-08-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2029-08-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0062-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-06-28",
+    "maturity_date": "2036-10-30",
+    "coupon_rate": 0.0356,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "A",
+    "sector": "NBFC",
+    "put_schedule": [
+      {
+        "exercise_date": "2031-10-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0063-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-12-23",
+    "maturity_date": "2046-12-31",
+    "coupon_rate": 0.0826,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0064-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-03-21",
+    "maturity_date": "2036-09-30",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/365F",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0065-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-09-18",
+    "maturity_date": "2031-12-28",
+    "coupon_rate": 0.0422,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "AA+",
+    "sector": "SOVEREIGN",
+    "floating_spread_bps": 254.9,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0066-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-09-28",
+    "maturity_date": "2033-04-30",
+    "coupon_rate": 0.0567,
+    "frequency": 1,
+    "day_count": "ACT/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "SOVEREIGN",
+    "step_schedule": [
+      {
+        "effective_date": "2026-09-28",
+        "coupon_rate": 0.0567
+      },
+      {
+        "effective_date": "2029-04-28",
+        "coupon_rate": 0.0692
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0067-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2025-11-26",
+    "maturity_date": "2033-03-31",
+    "coupon_rate": 0.0874,
+    "frequency": 1,
+    "day_count": "30/360_US",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "AA+",
+    "sector": "NBFC",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0068-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-07-12",
+    "maturity_date": "2027-08-15",
+    "coupon_rate": 0.059,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "AA+",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0069-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-09-19",
+    "maturity_date": "2031-09-30",
+    "coupon_rate": 0.0708,
+    "frequency": 4,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "AA+",
+    "sector": "SOVEREIGN",
+    "put_schedule": [
+      {
+        "exercise_date": "2028-09-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0070-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-06-15",
+    "maturity_date": "2041-10-15",
+    "coupon_rate": 0.0926,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0071-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-02-09",
+    "maturity_date": "2029-02-28",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0072-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2025-11-22",
+    "maturity_date": "2033-05-31",
+    "coupon_rate": 0.0762,
+    "frequency": 1,
+    "day_count": "ACT/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "AAA",
+    "sector": "NBFC",
+    "floating_spread_bps": 239.9,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0073-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-10-13",
+    "maturity_date": "2029-01-28",
+    "coupon_rate": 0.0707,
+    "frequency": 2,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "BBB",
+    "sector": "BANKING",
+    "step_schedule": [
+      {
+        "effective_date": "2026-10-13",
+        "coupon_rate": 0.0707
+      },
+      {
+        "effective_date": "2027-01-28",
+        "coupon_rate": 0.0832
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0074-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2025-07-24",
+    "maturity_date": "2041-05-31",
+    "coupon_rate": 0.0398,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "NBFC",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0075-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-10-23",
+    "maturity_date": "2027-11-30",
+    "coupon_rate": 0.0374,
+    "frequency": 4,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0076-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-12-28",
+    "maturity_date": "2041-08-15",
+    "coupon_rate": 0.0559,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "INFRA",
+    "put_schedule": [
+      {
+        "exercise_date": "2033-08-15",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0077-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-12-14",
+    "maturity_date": "2033-07-15",
+    "coupon_rate": 0.0403,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 7,
+    "rating": "BB",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0078-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-04-21",
+    "maturity_date": "2046-01-28",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0079-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2025-08-01",
+    "maturity_date": "2029-05-31",
+    "coupon_rate": 0.0641,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "SOVEREIGN",
+    "sector": "SOVEREIGN",
+    "floating_spread_bps": 129.8,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0080-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-09-14",
+    "maturity_date": "2031-02-28",
+    "coupon_rate": 0.0739,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BB",
+    "sector": "INFRA",
+    "step_schedule": [
+      {
+        "effective_date": "2025-09-14",
+        "coupon_rate": 0.0739
+      },
+      {
+        "effective_date": "2028-02-28",
+        "coupon_rate": 0.0864
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0081-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-07-17",
+    "maturity_date": "2046-08-28",
+    "coupon_rate": 0.0464,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "AA+",
+    "sector": "SOVEREIGN",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0082-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-09-24",
+    "maturity_date": "2033-01-30",
+    "coupon_rate": 0.0529,
+    "frequency": 4,
+    "day_count": "30/360_US",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AA",
+    "sector": "BANKING",
+    "call_schedule": [
+      {
+        "exercise_date": "2029-01-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2030-01-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0083-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-02-09",
+    "maturity_date": "2036-09-30",
+    "coupon_rate": 0.091,
+    "frequency": 2,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "INFRA",
+    "put_schedule": [
+      {
+        "exercise_date": "2031-09-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0084-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-06-09",
+    "maturity_date": "2027-12-31",
+    "coupon_rate": 0.0898,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0085-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-08-30",
+    "maturity_date": "2036-02-29",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "BB",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0086-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-03-23",
+    "maturity_date": "2028-05-30",
+    "coupon_rate": 0.0766,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "INFRA",
+    "floating_spread_bps": 231.9,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0087-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-01-06",
+    "maturity_date": "2027-02-28",
+    "coupon_rate": 0.0761,
+    "frequency": 4,
+    "day_count": "ACT/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "CORPORATE",
+    "step_schedule": [
+      {
+        "effective_date": "2026-01-06",
+        "coupon_rate": 0.0761
+      },
+      {
+        "effective_date": "2027-02-28",
+        "coupon_rate": 0.0886
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0088-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-08-25",
+    "maturity_date": "2046-12-30",
+    "coupon_rate": 0.0378,
+    "frequency": 1,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "NBFC",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0089-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-02-20",
+    "maturity_date": "2031-07-28",
+    "coupon_rate": 0.0455,
+    "frequency": 1,
+    "day_count": "30/360_US",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AAA",
+    "sector": "NBFC",
+    "call_schedule": [
+      {
+        "exercise_date": "2028-07-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2029-07-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0090-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-12-27",
+    "maturity_date": "2046-05-31",
+    "coupon_rate": 0.075,
+    "frequency": 2,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "BANKING",
+    "put_schedule": [
+      {
+        "exercise_date": "2036-05-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0091-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-12-26",
+    "maturity_date": "2033-07-30",
+    "coupon_rate": 0.0857,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0092-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-01-28",
+    "maturity_date": "2036-05-30",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "BB",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0093-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2025-09-18",
+    "maturity_date": "2046-05-28",
+    "coupon_rate": 0.0831,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "CORPORATE",
+    "floating_spread_bps": 108.0,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0094-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-11-01",
+    "maturity_date": "2046-10-30",
+    "coupon_rate": 0.0429,
+    "frequency": 4,
+    "day_count": "ACT/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "SOVEREIGN",
+    "step_schedule": [
+      {
+        "effective_date": "2026-11-01",
+        "coupon_rate": 0.0429
+      },
+      {
+        "effective_date": "2036-10-28",
+        "coupon_rate": 0.0554
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0095-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-02-20",
+    "maturity_date": "2036-09-30",
+    "coupon_rate": 0.0504,
+    "frequency": 1,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "CORPORATE",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0096-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-10-28",
+    "maturity_date": "2029-04-30",
+    "coupon_rate": 0.0569,
+    "frequency": 4,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "SOVEREIGN",
+    "sector": "INFRA",
+    "call_schedule": [
+      {
+        "exercise_date": "2027-04-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2028-04-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0097-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-12-09",
+    "maturity_date": "2036-12-30",
+    "coupon_rate": 0.0579,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "SOVEREIGN",
+    "sector": "SOVEREIGN",
+    "put_schedule": [
+      {
+        "exercise_date": "2031-12-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0098-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-08-07",
+    "maturity_date": "2036-10-28",
+    "coupon_rate": 0.0388,
+    "frequency": 4,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0099-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-06-16",
+    "maturity_date": "2027-08-15",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "AA+",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0100-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-01-22",
+    "maturity_date": "2041-12-28",
+    "coupon_rate": 0.0743,
+    "frequency": 2,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "BANKING",
+    "floating_spread_bps": 87.8,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0101-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-07-21",
+    "maturity_date": "2046-06-15",
+    "coupon_rate": 0.057,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "CORPORATE",
+    "step_schedule": [
+      {
+        "effective_date": "2026-07-21",
+        "coupon_rate": 0.057
+      },
+      {
+        "effective_date": "2036-06-15",
+        "coupon_rate": 0.0695
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0102-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-10-03",
+    "maturity_date": "2046-11-28",
+    "coupon_rate": 0.0734,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "SOVEREIGN",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0103-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-10-14",
+    "maturity_date": "2031-09-28",
+    "coupon_rate": 0.048,
+    "frequency": 4,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "SOVEREIGN",
+    "sector": "BANKING",
+    "call_schedule": [
+      {
+        "exercise_date": "2028-09-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2029-09-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0104-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-09-13",
+    "maturity_date": "2029-09-30",
+    "coupon_rate": 0.0416,
+    "frequency": 1,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "NBFC",
+    "put_schedule": [
+      {
+        "exercise_date": "2027-09-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0105-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-11-10",
+    "maturity_date": "2036-03-30",
+    "coupon_rate": 0.0426,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BB",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0106-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-04-01",
+    "maturity_date": "2028-09-28",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0107-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-04-14",
+    "maturity_date": "2041-11-15",
+    "coupon_rate": 0.0777,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AAA",
+    "sector": "CORPORATE",
+    "floating_spread_bps": 67.8,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0108-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-05-07",
+    "maturity_date": "2036-10-30",
+    "coupon_rate": 0.0653,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "AA",
+    "sector": "NBFC",
+    "step_schedule": [
+      {
+        "effective_date": "2026-05-07",
+        "coupon_rate": 0.0653
+      },
+      {
+        "effective_date": "2031-10-28",
+        "coupon_rate": 0.0778
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0109-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-05-29",
+    "maturity_date": "2041-08-31",
+    "coupon_rate": 0.0788,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "INFRA",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0110-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-10-03",
+    "maturity_date": "2028-02-15",
+    "coupon_rate": 0.0408,
+    "frequency": 2,
+    "day_count": "30E/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "A",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0111-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-12-10",
+    "maturity_date": "2036-02-29",
+    "coupon_rate": 0.0874,
+    "frequency": 2,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AA+",
+    "sector": "BANKING",
+    "put_schedule": [
+      {
+        "exercise_date": "2031-02-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0112-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-01-27",
+    "maturity_date": "2028-09-28",
+    "coupon_rate": 0.0744,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0113-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-10-01",
+    "maturity_date": "2031-07-15",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0114-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-05-23",
+    "maturity_date": "2036-01-28",
+    "coupon_rate": 0.069,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "SOVEREIGN",
+    "floating_spread_bps": 87.3,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0115-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-03-31",
+    "maturity_date": "2041-06-28",
+    "coupon_rate": 0.0537,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "SOVEREIGN",
+    "step_schedule": [
+      {
+        "effective_date": "2026-03-31",
+        "coupon_rate": 0.0537
+      },
+      {
+        "effective_date": "2033-06-28",
+        "coupon_rate": 0.0662
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0116-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2025-12-08",
+    "maturity_date": "2027-02-28",
+    "coupon_rate": 0.0747,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "SOVEREIGN",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0117-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-05-26",
+    "maturity_date": "2028-07-15",
+    "coupon_rate": 0.0757,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0118-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-11-15",
+    "maturity_date": "2027-04-30",
+    "coupon_rate": 0.081,
+    "frequency": 1,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0119-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-08-21",
+    "maturity_date": "2041-03-31",
+    "coupon_rate": 0.0772,
+    "frequency": 4,
+    "day_count": "30/360_US",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0120-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-08-04",
+    "maturity_date": "2046-02-28",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0121-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-06-05",
+    "maturity_date": "2027-03-31",
+    "coupon_rate": 0.0902,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "A",
+    "sector": "INFRA",
+    "floating_spread_bps": 155.3,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0122-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-08-30",
+    "maturity_date": "2041-05-30",
+    "coupon_rate": 0.055,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "NBFC",
+    "step_schedule": [
+      {
+        "effective_date": "2025-08-30",
+        "coupon_rate": 0.055
+      },
+      {
+        "effective_date": "2033-05-28",
+        "coupon_rate": 0.0675
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0123-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-09-27",
+    "maturity_date": "2031-03-30",
+    "coupon_rate": 0.0454,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BB",
+    "sector": "SOVEREIGN",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0124-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-12-05",
+    "maturity_date": "2046-10-30",
+    "coupon_rate": 0.054,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "BANKING",
+    "call_schedule": [
+      {
+        "exercise_date": "2036-10-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2037-10-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0125-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-05-22",
+    "maturity_date": "2027-09-15",
+    "coupon_rate": 0.0627,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0126-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-03-27",
+    "maturity_date": "2041-10-15",
+    "coupon_rate": 0.0895,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AAA",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0127-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-09-27",
+    "maturity_date": "2046-06-15",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "AA",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0128-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-05-16",
+    "maturity_date": "2029-06-30",
+    "coupon_rate": 0.0595,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "SOVEREIGN",
+    "floating_spread_bps": 189.2,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0129-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-07-12",
+    "maturity_date": "2033-12-28",
+    "coupon_rate": 0.0399,
+    "frequency": 2,
+    "day_count": "30E/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "AAA",
+    "sector": "SOVEREIGN",
+    "step_schedule": [
+      {
+        "effective_date": "2026-07-12",
+        "coupon_rate": 0.0399
+      },
+      {
+        "effective_date": "2029-12-28",
+        "coupon_rate": 0.0524
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0130-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-06-13",
+    "maturity_date": "2028-09-30",
+    "coupon_rate": 0.0825,
+    "frequency": 4,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AA+",
+    "sector": "CORPORATE",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0131-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-06-13",
+    "maturity_date": "2036-03-28",
+    "coupon_rate": 0.0919,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "BANKING",
+    "call_schedule": [
+      {
+        "exercise_date": "2031-03-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2032-03-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0132-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-03-04",
+    "maturity_date": "2028-09-15",
+    "coupon_rate": 0.0552,
+    "frequency": 4,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0133-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-11-14",
+    "maturity_date": "2029-08-15",
+    "coupon_rate": 0.0569,
+    "frequency": 2,
+    "day_count": "30E/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "AAA",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0134-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-06-13",
+    "maturity_date": "2031-08-28",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/360",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "A",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0135-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-08-28",
+    "maturity_date": "2041-04-28",
+    "coupon_rate": 0.0381,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "NBFC",
+    "floating_spread_bps": 100.0,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0136-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-09-19",
+    "maturity_date": "2029-07-15",
+    "coupon_rate": 0.084,
+    "frequency": 1,
+    "day_count": "ACT/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "A",
+    "sector": "BANKING",
+    "step_schedule": [
+      {
+        "effective_date": "2025-09-19",
+        "coupon_rate": 0.084
+      },
+      {
+        "effective_date": "2027-07-15",
+        "coupon_rate": 0.0965
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0137-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-05-05",
+    "maturity_date": "2031-02-28",
+    "coupon_rate": 0.0367,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "INFRA",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0138-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-10-26",
+    "maturity_date": "2029-12-31",
+    "coupon_rate": 0.0719,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "A",
+    "sector": "SOVEREIGN",
+    "call_schedule": [
+      {
+        "exercise_date": "2027-12-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2028-12-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0139-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-09-23",
+    "maturity_date": "2041-05-28",
+    "coupon_rate": 0.0423,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "INFRA",
+    "put_schedule": [
+      {
+        "exercise_date": "2033-05-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0140-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-12-30",
+    "maturity_date": "2027-09-28",
+    "coupon_rate": 0.0436,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "AA",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0141-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-02-23",
+    "maturity_date": "2028-06-15",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0142-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-07-12",
+    "maturity_date": "2036-12-15",
+    "coupon_rate": 0.0823,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "BANKING",
+    "floating_spread_bps": 160.1,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0143-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-09-19",
+    "maturity_date": "2029-11-30",
+    "coupon_rate": 0.0637,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "NBFC",
+    "step_schedule": [
+      {
+        "effective_date": "2025-09-19",
+        "coupon_rate": 0.0637
+      },
+      {
+        "effective_date": "2027-11-28",
+        "coupon_rate": 0.0762
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0144-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2025-10-09",
+    "maturity_date": "2027-04-15",
+    "coupon_rate": 0.091,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "NBFC",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0145-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-05-20",
+    "maturity_date": "2033-01-30",
+    "coupon_rate": 0.0425,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 5,
+    "rating": "AA+",
+    "sector": "NBFC",
+    "call_schedule": [
+      {
+        "exercise_date": "2029-01-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2030-01-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0146-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-11-29",
+    "maturity_date": "2046-08-30",
+    "coupon_rate": 0.051,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 7,
+    "rating": "BB",
+    "sector": "NBFC",
+    "put_schedule": [
+      {
+        "exercise_date": "2036-08-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0147-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-06-07",
+    "maturity_date": "2033-02-15",
+    "coupon_rate": 0.0747,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "AA+",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0148-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-11-11",
+    "maturity_date": "2027-06-30",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "A",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0149-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-09-06",
+    "maturity_date": "2027-10-31",
+    "coupon_rate": 0.0426,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 7,
+    "rating": "SOVEREIGN",
+    "sector": "SOVEREIGN",
+    "floating_spread_bps": 73.8,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0150-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-07-21",
+    "maturity_date": "2046-06-30",
+    "coupon_rate": 0.0808,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "BANKING",
+    "step_schedule": [
+      {
+        "effective_date": "2025-07-21",
+        "coupon_rate": 0.0808
+      },
+      {
+        "effective_date": "2036-06-28",
+        "coupon_rate": 0.0933
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0151-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-09-21",
+    "maturity_date": "2031-01-28",
+    "coupon_rate": 0.0661,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "AAA",
+    "sector": "SOVEREIGN",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0152-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-11-28",
+    "maturity_date": "2033-08-28",
+    "coupon_rate": 0.0431,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "BANKING",
+    "call_schedule": [
+      {
+        "exercise_date": "2029-08-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2030-08-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0153-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-11-20",
+    "maturity_date": "2036-02-29",
+    "coupon_rate": 0.0861,
+    "frequency": 2,
+    "day_count": "30E/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "NBFC",
+    "put_schedule": [
+      {
+        "exercise_date": "2031-02-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0154-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-10-10",
+    "maturity_date": "2031-08-15",
+    "coupon_rate": 0.0682,
+    "frequency": 2,
+    "day_count": "ACT/360",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0155-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-02-22",
+    "maturity_date": "2046-07-31",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0156-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-09-14",
+    "maturity_date": "2036-09-28",
+    "coupon_rate": 0.061,
+    "frequency": 1,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "NBFC",
+    "floating_spread_bps": 111.0,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0157-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-05-25",
+    "maturity_date": "2031-09-30",
+    "coupon_rate": 0.05,
+    "frequency": 1,
+    "day_count": "30E/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "A",
+    "sector": "CORPORATE",
+    "step_schedule": [
+      {
+        "effective_date": "2026-05-25",
+        "coupon_rate": 0.05
+      },
+      {
+        "effective_date": "2028-09-28",
+        "coupon_rate": 0.0625
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0158-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-01-19",
+    "maturity_date": "2029-10-28",
+    "coupon_rate": 0.0745,
+    "frequency": 1,
+    "day_count": "30E/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "SOVEREIGN",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0159-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-12-20",
+    "maturity_date": "2033-04-30",
+    "coupon_rate": 0.0733,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "INFRA",
+    "call_schedule": [
+      {
+        "exercise_date": "2029-04-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2030-04-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0160-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-03-31",
+    "maturity_date": "2033-02-15",
+    "coupon_rate": 0.0614,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AAA",
+    "sector": "BANKING",
+    "put_schedule": [
+      {
+        "exercise_date": "2029-02-15",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0161-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-11-08",
+    "maturity_date": "2036-06-30",
+    "coupon_rate": 0.0806,
+    "frequency": 1,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "SOVEREIGN",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0162-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-07-15",
+    "maturity_date": "2046-03-15",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0163-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2025-07-28",
+    "maturity_date": "2036-10-30",
+    "coupon_rate": 0.0808,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "SOVEREIGN",
+    "sector": "CORPORATE",
+    "floating_spread_bps": 248.0,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0164-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-07-18",
+    "maturity_date": "2046-04-30",
+    "coupon_rate": 0.038,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "NBFC",
+    "step_schedule": [
+      {
+        "effective_date": "2026-07-18",
+        "coupon_rate": 0.038
+      },
+      {
+        "effective_date": "2036-04-28",
+        "coupon_rate": 0.0505
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0165-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2025-11-11",
+    "maturity_date": "2033-06-30",
+    "coupon_rate": 0.0377,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "SOVEREIGN",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0166-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-10-23",
+    "maturity_date": "2046-09-30",
+    "coupon_rate": 0.0758,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "BANKING",
+    "call_schedule": [
+      {
+        "exercise_date": "2036-09-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2037-09-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0167-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-10-28",
+    "maturity_date": "2036-03-28",
+    "coupon_rate": 0.0655,
+    "frequency": 4,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "BANKING",
+    "put_schedule": [
+      {
+        "exercise_date": "2031-03-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0168-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-02-26",
+    "maturity_date": "2046-08-28",
+    "coupon_rate": 0.0886,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "A",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0169-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-03-04",
+    "maturity_date": "2036-09-30",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30E/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0170-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-01-24",
+    "maturity_date": "2041-05-15",
+    "coupon_rate": 0.0635,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "A",
+    "sector": "SOVEREIGN",
+    "floating_spread_bps": 210.4,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0171-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-09-04",
+    "maturity_date": "2041-11-28",
+    "coupon_rate": 0.0694,
+    "frequency": 1,
+    "day_count": "30E/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "AA+",
+    "sector": "INFRA",
+    "step_schedule": [
+      {
+        "effective_date": "2026-09-04",
+        "coupon_rate": 0.0694
+      },
+      {
+        "effective_date": "2033-11-28",
+        "coupon_rate": 0.0819
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0172-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-04-21",
+    "maturity_date": "2029-12-28",
+    "coupon_rate": 0.0651,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "AAA",
+    "sector": "SOVEREIGN",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0173-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-12-14",
+    "maturity_date": "2036-08-31",
+    "coupon_rate": 0.0924,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AA",
+    "sector": "NBFC",
+    "call_schedule": [
+      {
+        "exercise_date": "2031-08-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2032-08-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0174-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-06-29",
+    "maturity_date": "2031-09-30",
+    "coupon_rate": 0.0915,
+    "frequency": 1,
+    "day_count": "ACT/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "BANKING",
+    "put_schedule": [
+      {
+        "exercise_date": "2028-09-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0175-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-06-24",
+    "maturity_date": "2033-02-28",
+    "coupon_rate": 0.0841,
+    "frequency": 2,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0176-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-08-02",
+    "maturity_date": "2036-08-30",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30E/360",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "AA+",
+    "sector": "SOVEREIGN"
+  },
+  {
+    "bond_id": "BOND-0177-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-09-09",
+    "maturity_date": "2033-02-28",
+    "coupon_rate": 0.038,
+    "frequency": 1,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "BANKING",
+    "floating_spread_bps": 197.8,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0178-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-12-05",
+    "maturity_date": "2028-03-15",
+    "coupon_rate": 0.0937,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "BANKING",
+    "step_schedule": [
+      {
+        "effective_date": "2025-12-05",
+        "coupon_rate": 0.0937
+      },
+      {
+        "effective_date": "2027-03-15",
+        "coupon_rate": 0.1062
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0179-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-06-25",
+    "maturity_date": "2036-11-15",
+    "coupon_rate": 0.0741,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "INFRA",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0180-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-08-15",
+    "maturity_date": "2046-12-30",
+    "coupon_rate": 0.0356,
+    "frequency": 1,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BBB",
+    "sector": "SOVEREIGN",
+    "call_schedule": [
+      {
+        "exercise_date": "2036-12-28",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2037-12-28",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0181-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-08-20",
+    "maturity_date": "2046-03-31",
+    "coupon_rate": 0.0466,
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "NBFC",
+    "put_schedule": [
+      {
+        "exercise_date": "2036-03-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0182-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2025-11-06",
+    "maturity_date": "2027-06-30",
+    "coupon_rate": 0.0755,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 7,
+    "rating": "AA+",
+    "sector": "CORPORATE"
+  },
+  {
+    "bond_id": "BOND-0183-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-12-11",
+    "maturity_date": "2041-02-28",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0184-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-04-04",
+    "maturity_date": "2031-05-30",
+    "coupon_rate": 0.0699,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "SOVEREIGN",
+    "sector": "CORPORATE",
+    "floating_spread_bps": 142.4,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0185-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-04-25",
+    "maturity_date": "2029-11-30",
+    "coupon_rate": 0.042,
+    "frequency": 4,
+    "day_count": "ACT/360",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AA",
+    "sector": "NBFC",
+    "step_schedule": [
+      {
+        "effective_date": "2026-04-25",
+        "coupon_rate": 0.042
+      },
+      {
+        "effective_date": "2027-11-28",
+        "coupon_rate": 0.0545
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0186-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2025-11-01",
+    "maturity_date": "2046-10-30",
+    "coupon_rate": 0.0771,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "AA",
+    "sector": "SOVEREIGN",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0187-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-10-10",
+    "maturity_date": "2036-10-15",
+    "coupon_rate": 0.0847,
+    "frequency": 1,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "SOVEREIGN",
+    "call_schedule": [
+      {
+        "exercise_date": "2031-10-15",
+        "strike_price": 101.0
+      },
+      {
+        "exercise_date": "2032-10-15",
+        "strike_price": 100.0
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0188-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-09-20",
+    "maturity_date": "2046-11-28",
+    "coupon_rate": 0.07,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "US_NYSE",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "A",
+    "sector": "INFRA",
+    "put_schedule": [
+      {
+        "exercise_date": "2036-11-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0189-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-02-03",
+    "maturity_date": "2046-01-31",
+    "coupon_rate": 0.0834,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0190-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2026-10-26",
+    "maturity_date": "2028-07-30",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "30E/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "SOVEREIGN",
+    "sector": "BANKING"
+  },
+  {
+    "bond_id": "BOND-0191-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-08-18",
+    "maturity_date": "2041-03-31",
+    "coupon_rate": 0.0946,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "BBB",
+    "sector": "SOVEREIGN",
+    "floating_spread_bps": 69.3,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0192-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2026-09-19",
+    "maturity_date": "2036-03-31",
+    "coupon_rate": 0.0426,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BBB",
+    "sector": "SOVEREIGN",
+    "step_schedule": [
+      {
+        "effective_date": "2026-09-19",
+        "coupon_rate": 0.0426
+      },
+      {
+        "effective_date": "2031-03-28",
+        "coupon_rate": 0.0551
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0193-AMOR",
+    "bond_type": "AMORTIZING",
+    "face_value": 100.0,
+    "issue_date": "2026-02-19",
+    "maturity_date": "2041-07-28",
+    "coupon_rate": 0.0626,
+    "frequency": 1,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "BB",
+    "sector": "INFRA",
+    "equal_amortization": true
+  },
+  {
+    "bond_id": "BOND-0194-CALL",
+    "bond_type": "CALLABLE",
+    "face_value": 100.0,
+    "issue_date": "2026-07-18",
+    "maturity_date": "2027-04-15",
+    "coupon_rate": 0.0706,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar": "TARGET",
+    "stub_type": "SHORT_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "AA",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0195-PUTA",
+    "bond_type": "PUTABLE",
+    "face_value": 100.0,
+    "issue_date": "2025-10-28",
+    "maturity_date": "2031-01-28",
+    "coupon_rate": 0.0946,
+    "frequency": 4,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "INDIA_FIMMDA",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 0,
+    "rating": "AAA",
+    "sector": "SOVEREIGN",
+    "put_schedule": [
+      {
+        "exercise_date": "2028-01-28",
+        "strike_price": 99.5
+      }
+    ]
+  },
+  {
+    "bond_id": "BOND-0196-FIXE",
+    "bond_type": "FIXED",
+    "face_value": 100.0,
+    "issue_date": "2026-04-21",
+    "maturity_date": "2031-05-30",
+    "coupon_rate": 0.0684,
+    "frequency": 1,
+    "day_count": "30/360_US",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_BACK",
+    "ex_dividend_days": 0,
+    "rating": "AA+",
+    "sector": "INFRA"
+  },
+  {
+    "bond_id": "BOND-0197-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "face_value": 100.0,
+    "issue_date": "2025-11-27",
+    "maturity_date": "2036-07-31",
+    "coupon_rate": 0.0,
+    "frequency": 0,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "PRECEDING",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 7,
+    "rating": "AA",
+    "sector": "NBFC"
+  },
+  {
+    "bond_id": "BOND-0198-FLOA",
+    "bond_type": "FLOATING",
+    "face_value": 100.0,
+    "issue_date": "2026-06-18",
+    "maturity_date": "2031-12-28",
+    "coupon_rate": 0.0899,
+    "frequency": 2,
+    "day_count": "30/360_US",
+    "business_day_convention": "UNADJUSTED",
+    "calendar": "WEEKENDS_ONLY",
+    "stub_type": "LONG_FRONT",
+    "ex_dividend_days": 5,
+    "rating": "AAA",
+    "sector": "BANKING",
+    "floating_spread_bps": 84.7,
+    "floating_floor": 0.025,
+    "floating_cap": 0.11,
+    "index_fixing_rate": 0.045
+  },
+  {
+    "bond_id": "BOND-0199-STEP",
+    "bond_type": "STEP_UP",
+    "face_value": 100.0,
+    "issue_date": "2025-08-03",
+    "maturity_date": "2028-08-30",
+    "coupon_rate": 0.0671,
+    "frequency": 1,
+    "day_count": "30E/360_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar": "US_NYSE",
+    "stub_type": "SHORT_BACK",
+    "ex_dividend_days": 5,
+    "rating": "BBB",
+    "sector": "SOVEREIGN",
+    "step_schedule": [
+      {
+        "effective_date": "2025-08-03",
+        "coupon_rate": 0.0671
+      },
+      {
+        "effective_date": "2027-08-28",
+        "coupon_rate": 0.0796
+      }
+    ]
+  }
+]

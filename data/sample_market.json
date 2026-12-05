@@ -1,0 +1,70 @@
+{
+  "as_of_date": "2026-12-03",
+  "curve_type": "PAR",
+  "compounding_frequency": 2,
+  "interpolation": "MONOTONE_CUBIC",
+  "points": [
+    {
+      "tenor_years": 0.083333,
+      "rate": 0.0429
+    },
+    {
+      "tenor_years": 0.166667,
+      "rate": 0.0435
+    },
+    {
+      "tenor_years": 0.25,
+      "rate": 0.0434
+    },
+    {
+      "tenor_years": 0.333333,
+      "rate": 0.044500000000000005
+    },
+    {
+      "tenor_years": 0.5,
+      "rate": 0.0452
+    },
+    {
+      "tenor_years": 1.0,
+      "rate": 0.0471
+    },
+    {
+      "tenor_years": 2.0,
+      "rate": 0.048600000000000004
+    },
+    {
+      "tenor_years": 3.0,
+      "rate": 0.0489
+    },
+    {
+      "tenor_years": 5.0,
+      "rate": 0.0492
+    },
+    {
+      "tenor_years": 7.0,
+      "rate": 0.0499
+    },
+    {
+      "tenor_years": 10.0,
+      "rate": 0.0508
+    },
+    {
+      "tenor_years": 20.0,
+      "rate": 0.0547
+    },
+    {
+      "tenor_years": 30.0,
+      "rate": 0.0542
+    }
+  ],
+  "credit_spreads_bps": {
+    "SOVEREIGN": 0.0,
+    "AAA": 35.0,
+    "AA+": 55.0,
+    "AA": 75.0,
+    "A": 115.0,
+    "BBB": 175.0,
+    "BB": 340.0
+  },
+  "short_rate_vol": 0.012
+}

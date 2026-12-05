@@ -1,0 +1,118 @@
+[
+  {
+    "issue_id": "PRIMARY-AUCTION-ORDERBOOK-10Y",
+    "bond": {
+      "bond_id": "UST-10Y-BENCHMARK",
+      "bond_type": "FIXED",
+      "face_value": 100.0,
+      "issue_date": "2026-06-06",
+      "maturity_date": "2036-12-15",
+      "coupon_rate": 0.0508,
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "US_NYSE",
+      "rating": "SOVEREIGN",
+      "sector": "TREASURY"
+    },
+    "target_issue_amount": 5000000.0,
+    "min_price": 92.0,
+    "max_price": 106.0,
+    "model_type": "ORDER_BOOK",
+    "orders": [
+      {
+        "investor_id": "INS-PENSION-01",
+        "price": 101.25,
+        "quantity": 900000.0
+      },
+      {
+        "investor_id": "INS-SOVEREIGN-02",
+        "price": 100.6,
+        "quantity": 1400000.0
+      },
+      {
+        "investor_id": "INS-MUTUAL-03",
+        "price": 100.1,
+        "quantity": 1500000.0
+      },
+      {
+        "investor_id": "INS-BANK-04",
+        "yield_rate": 0.0512,
+        "quantity": 1750000.0
+      },
+      {
+        "investor_id": "INS-HF-05",
+        "yield_rate": 0.0525,
+        "quantity": 2200000.0
+      },
+      {
+        "investor_id": "INS-DISTRESSED-06",
+        "price": 97.5,
+        "quantity": 3000000.0
+      }
+    ]
+  },
+  {
+    "issue_id": "CONST-ELASTICITY-NBFC-5Y",
+    "bond": {
+      "bond_id": "YUBI-IND-CORP-CALLABLE-5Y",
+      "bond_type": "CALLABLE",
+      "face_value": 100.0,
+      "issue_date": "2026-08-05",
+      "maturity_date": "2031-06-30",
+      "coupon_rate": 0.0725,
+      "frequency": 2,
+      "day_count": "ACT/365F",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "calendar": "INDIA_FIMMDA",
+      "rating": "AA",
+      "sector": "NBFC",
+      "call_schedule": [
+        {
+          "exercise_date": "2028-06-30",
+          "strike_price": 101.5
+        },
+        {
+          "exercise_date": "2029-06-30",
+          "strike_price": 100.5
+        },
+        {
+          "exercise_date": "2030-06-30",
+          "strike_price": 100.0
+        }
+      ]
+    },
+    "target_issue_amount": 2500000.0,
+    "min_price": 90.0,
+    "max_price": 108.0,
+    "model_type": "CONSTANT_ELASTICITY",
+    "base_quantity": 2800000.0,
+    "reference_price": 100.0,
+    "elasticity_epsilon": 5.2
+  },
+  {
+    "issue_id": "LOGISTIC-DEMAND-ABS-4Y",
+    "bond": {
+      "bond_id": "YUBI-AMORT-ABS-4Y",
+      "bond_type": "AMORTIZING",
+      "face_value": 100.0,
+      "issue_date": "2026-10-04",
+      "maturity_date": "2030-03-31",
+      "coupon_rate": 0.068,
+      "frequency": 4,
+      "day_count": "ACT/360",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "calendar": "INDIA_FIMMDA",
+      "equal_amortization": true,
+      "rating": "AA+",
+      "sector": "SECURITIZED"
+    },
+    "target_issue_amount": 3200000.0,
+    "min_price": 94.0,
+    "max_price": 105.0,
+    "model_type": "LOGISTIC",
+    "base_quantity": 3500000.0,
+    "reference_price": 100.5,
+    "logistic_steepness": 0.45
+  }
+]
