@@ -2,7 +2,7 @@
 **Candidate Name:** Yash Pratap Singh  
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI10012  
 **GitHub Repository Link:** https://github.com/Yash-Singh607/yubi-challenge-1  
-**Target Commit Hash:** [Exact 7-to-40 Character Commit SHA]  
+**Target Commit Hash:** 064fa14491043f1df9420db2476c7bfb7e9d3a46  
 
 ---
 
